@@ -1,0 +1,124 @@
+{
+  "documentacion": "../../DOCUMENTACION_DATOS.md",
+  "analisis_comparativo": "../../preparacion/comprobacion-octubre/resumen-comparacion-espacial.json",
+  "intervalo": "[2024-10-08,2024-10-17) UTC; magnetismo incluye octubre completo",
+  "transformaciones": [
+    "TEC: selección exacta de etiqueta de celda 41 N, 0 E, sin promedio adicional",
+    "foF2: valores y CS originales; los descriptores QD son // en todas las filas auditadas",
+    "GOES: telescopio 4, canal E2; fecha trasladada 150 segundos al centro de intervalo",
+    "Ningún filtro de calidad aplicado a los valores exportados; ausentes como nan",
+    "Dst-docente: construcción auditada; centros horarios HH:29:30 según Kyoto HAPI"
+  ],
+  "citas_TEC": [
+    {
+      "day": "2024-10-08",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/08oct24/gps241008g.003.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/08oct24&file_list=gps241008g.003.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-09",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/09oct24/gps241009g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/09oct24&file_list=gps241009g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-10",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/10oct24/gps241010g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/10oct24&file_list=gps241010g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-11",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/11oct24/gps241011g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/11oct24&file_list=gps241011g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-12",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/12oct24/gps241012g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/12oct24&file_list=gps241012g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-13",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/13oct24/gps241013g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/13oct24&file_list=gps241013g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-14",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/14oct24/gps241014g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/14oct24&file_list=gps241014g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-15",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/15oct24/gps241015g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/15oct24&file_list=gps241015g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    },
+    {
+      "day": "2024-10-16",
+      "file": "/opt/openmadrigal/madroot/experiments4/2024/gps/16oct24/gps241016g.002.hdf5",
+      "citation": "https://w3id.org/cedar?experiment_list=experiments4/2024/gps/16oct24&file_list=gps241016g.002.hdf5",
+      "kindat": 3500,
+      "status": "final",
+      "region": "latitude 40..42 N, longitude -1..2 E",
+      "product": "GNSS vertical TEC, 1 deg x 1 deg x 5 min"
+    }
+  ],
+  "entradas_sha256": {
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241008-ebro-region.txt": "a93a1e6ca2d2c83b7ae7a4bf699a097eed2462970d59883973fc1f23c8857b2b",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241008_v2-0-3.nc": "b91361f297ca00cb6a9f6e2cbb681e5bd637c345b39afe2b05fa0c915e7bcb85",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241009-ebro-region.txt": "2052443bf383d63e4dce0ab5979212c27ff87a1b109a6b590935e66179a4ffb7",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241009_v2-0-3.nc": "7f8c7f1963dcc8d2810fb07d14fd2a6f9f94b8a3abe0fbadd97f3f6386efbc53",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241010-ebro-region.txt": "f4a37fd4a71c0b066742a3b6e901d78be1084691081d4f3c7c03d86eac5eb604",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241010_v2-0-3.nc": "0ddc64ac6025c6f14b479daf9592493b067439bdca9ec6b0d2d325259420cfed",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241011-ebro-region.txt": "ff33122c10708c190bfe088b8617fa40f5cb5d372928f0ccc52015e3b1bb0de1",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241011_v2-0-3.nc": "436ec6cfaec0644871cd91c799d2fbbe55b81430df778413a6c0d2d097f7b281",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241012-ebro-region.txt": "3a9993845abc8d0e769dd2e7d1106e4b314a05d0150a3a59c15adeadd3685dd5",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241012_v2-0-3.nc": "7f9bb6bb30cfa7c5d265cc1d8209732312ee4fb087699855d97612ddbec543aa",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241013-ebro-region.txt": "ba5d1d611d4dd1701aec3233882630f317810337b9c410a4b7f52e4a9f894891",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241013_v2-0-3.nc": "33df6e281a9996040333667390edaddc518b8a6f028653a3578eb328bd5e8111",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241014-ebro-region.txt": "69511a91b1b514d076120733a2130bb270516f58c4d9af53d39e7a93f15adb68",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241014_v2-0-3.nc": "4d0bc77ff4b3aca5d90003d1504dc6125f3728a6279e01cae0dcb459001e0fb3",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241015-ebro-region.txt": "aefc2f1e5ebf92f3b566fcbda86dcd3db441ce21e1988c07493353b81e186831",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241015_v2-0-3.nc": "89d7837267d6699be1a68e265e074a35cd81a51f87feecefe0ba6d8d3ac5ee9e",
+    "preparacion\\comprobacion-octubre\\tec-gnss-20241016-ebro-region.txt": "0583569e271adad80c4f030bff623859bd356ff1be62b6fc62d47b3b0b568e27",
+    "preparacion\\comprobacion-octubre\\sci_mpsh-l2-avg5m_g16_d20241016_v2-0-3.nc": "638804bec383f263cb24841d3653c07a248c62daf1b676b083e244630bac3983",
+    "preparacion\\comprobacion-octubre\\EB040-foF2-20241008-17.txt": "cf116dce6f522b4159f15aadbc07ecac85bf9449e4aec38c7ec6cd7bb5c9c4d9",
+    "preparacion\\comprobacion-octubre\\dst-comparacion-horaria.csv": "bcc3644595d7a14577dde59db719095f856aa9e0b937ddf56dcd601100f333c8"
+  },
+  "fuentes": {
+    "foF2": "https://giro.uml.edu/didbase/scaled.php",
+    "GIRO_condiciones": "https://ulcar.uml.edu/DIDBase/RulesOfTheRoadForDIDBase.htm",
+    "GOES": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/",
+    "Dst": "https://wdc.kugi.kyoto-u.ac.jp/dst_provisional/202410/"
+  },
+  "aviso": "Prototipo: filtros exploratorios y selección científica no definitiva."
+}

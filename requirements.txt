@@ -1,0 +1,6 @@
+numpy
+matplotlib
+netCDF4
+nbformat
+nbclient
+ipykernel
