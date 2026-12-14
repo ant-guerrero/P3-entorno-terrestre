@@ -1,58 +1,46 @@
 # P3 · Análisis del entorno terrestre
 
-Repositorio local de trabajo para la versión definitiva de la práctica.
-Combina la reconstrucción docente del Dst del notebook 1 de `P3-revisada`
-con los notebooks 2 y 3 de `P3-publicacion`.
+En esta práctica estudiarás las tormentas geomagnéticas de octubre de 2024
+con observaciones magnéticas, ionosféricas y de electrones.
 
-## Secuencia de la práctica
+## Abrir la práctica
 
-1. `01_del_magnetometro_al_Dst_docente.ipynb`: construir un índice docente
-   a partir de cuatro observatorios y compararlo con el Dst provisional de
-   Kyoto. No reproduce el algoritmo oficial.
-2. `02_ionosfera_y_electrones.ipynb`: explorar TEC, foF2 y flujo electrónico
-   de GOES-16.
-3. `03_sintesis_entorno_terrestre.ipynb`: reunir las observaciones y
-   discutir sus diferencias y limitaciones.
+Elige uno de estos accesos para abrir la práctica en Jupyter:
 
-Los notebooks usan datos locales y no descargan información al ejecutarse.
-Abre esta carpeta como raíz del workspace en VS Code y ejecuta las celdas
-en orden.
+[![Abrir en mybinder.org](https://img.shields.io/badge/Abrir-mybinder.org-orange)](https://mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
+[![Abrir en 2i2c](https://img.shields.io/badge/Abrir-2i2c-blue)](https://2i2c.mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
+[![Abrir en GESIS](https://img.shields.io/badge/Abrir-GESIS-green)](https://gesis.mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
 
-## Preparación
+La primera vez puede tardar varios minutos. Si un acceso falla, prueba otro
+o utiliza la ejecución local indicada más abajo.
 
-Se requiere Python 3.10 o posterior. En PowerShell:
+## Realizar la práctica
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+1. Abre los notebooks en este orden:
+   - [1. Del magnetómetro al Dst-docente](01_del_magnetometro_al_Dst_docente.ipynb).
+   - [2. Ionosfera y electrones](02_ionosfera_y_electrones.ipynb).
+   - [3. Síntesis del entorno terrestre](03_sintesis_entorno_terrestre.ipynb).
+2. Ejecuta las celdas de cada notebook en orden. En JupyterLab puedes usar
+   **Run → Run All Cells**.
+3. Contesta en Blackboard las preguntas numeradas de los notebooks,
+   apoyándote en las gráficas y observaciones de la práctica.
+
+Los datos están incluidos en el repositorio y no se descargan durante la
+ejecución. Se utilizan exclusivamente con fines docentes.
+
+**La sesión de Binder es temporal.** Descarga los archivos que quieras
+conservar antes de cerrarla y no introduzcas datos privados en ella.
+
+## Ejecución local
+
+Si prefieres trabajar en tu equipo, descarga este repositorio y abre su
+carpeta en VS Code con las extensiones de Python y Jupyter instaladas.
+Con Python 3.10 o posterior, instala las dependencias desde una terminal
+abierta en esa carpeta:
+
+```shell
 python -m pip install -r requirements.txt
 ```
 
-En VS Code, selecciona el intérprete de `.venv` como kernel de los notebooks.
-
-## Preguntas para Blackboard Ultra
-
-Las preguntas de los tres notebooks están numeradas del 01 al 24. El archivo
-`P3_preguntas_abiertas_QTI21.zip` contiene una copia como preguntas de
-desarrollo para corrección manual. En Blackboard: **Gestionar bancos → + →
-Importar desde paquete QTI 2.1**; después se pueden reutilizar en una prueba.
-Las preguntas remiten a las gráficas de los notebooks, que no se incluyen en
-el paquete. Comprueba los enunciados y la importación antes de usarlo con
-alumnado.
-
-Si se modifican los enunciados, ejecuta `python generar_banco_qti.py` para
-regenerar el ZIP. El script comprueba que las 24 preguntas estén en orden.
-
-## Contenido
-
-- `datos/`: observaciones y series preparadas que usan los tres notebooks.
-- `preparacion/comprobacion-octubre/`: referencia del Dst provisional de
-  Kyoto utilizada en la comparación del notebook 1.
-- `p3_magnetismo.py`, `p3_entorno.py` y `p3_contexto.py`: lectores y
-  funciones auxiliares estrictamente necesarias para ejecutar los notebooks;
-  no se incluyen los scripts de preparación ni las pruebas del repositorio
-  de publicación.
-- `DOCUMENTACION_DATOS.md`: procedencia, transformaciones y limitaciones.
-
-Los resultados y filtros de ionosfera y electrones son exploratorios.
-Consulta la documentación de datos antes de interpretar o redistribuirlos.
+Selecciona el intérprete de Python como kernel de los notebooks y ejecuta
+sus celdas en orden.
