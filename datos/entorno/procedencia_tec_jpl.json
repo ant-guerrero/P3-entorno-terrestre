@@ -1,0 +1,72 @@
+{
+  "producto": "JPL0OPSFIN, mapas globales IONEX finales GPS",
+  "intervalo_utc": "[2024-10-08, 2024-10-17)",
+  "resolucion": "2 horas, 2.5 grados latitud x 5 grados longitud",
+  "celdas": {
+    "ebro": {
+      "latitud_N": 40.0,
+      "longitud_E": 0.0
+    },
+    "kokubunji": {
+      "latitud_N": 35.0,
+      "longitud_E": 140.0
+    }
+  },
+  "transformacion": "Extraccion de nodos sin interpolacion; 9999 es ausencia; se excluye el mapa de 00 UTC del dia siguiente.",
+  "fuentes": [
+    {
+      "fecha": "2024-10-08",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242820000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242820000_01D_02H_GIM.INX.gz",
+      "sha256": "adf42422a8afcec2e450ae53df8f87f628604d434c85b117ad67c8badb684e3c"
+    },
+    {
+      "fecha": "2024-10-09",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242830000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242830000_01D_02H_GIM.INX.gz",
+      "sha256": "1b592a1ddf908433030f9d4f878c0aca350ebbf75f863d0cc754fcd1f927dc27"
+    },
+    {
+      "fecha": "2024-10-10",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242840000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242840000_01D_02H_GIM.INX.gz",
+      "sha256": "23e5209b29d25f723b51edecee1e7785c99068def731d4c9750973df24234185"
+    },
+    {
+      "fecha": "2024-10-11",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242850000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242850000_01D_02H_GIM.INX.gz",
+      "sha256": "dc77eb3407749a83af5bb1e98dc3fd88eeb2072ab1ac8327171122244ad68277"
+    },
+    {
+      "fecha": "2024-10-12",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242860000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242860000_01D_02H_GIM.INX.gz",
+      "sha256": "160a1e32956b350a49591db1c30c6b121949293b51fec45911d4c7a8c4253b1b"
+    },
+    {
+      "fecha": "2024-10-13",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242870000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242870000_01D_02H_GIM.INX.gz",
+      "sha256": "4858e462ac3556e1a06933ad62cb28dae910e1bca476779275042930fba7813e"
+    },
+    {
+      "fecha": "2024-10-14",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242880000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242880000_01D_02H_GIM.INX.gz",
+      "sha256": "ba1090b24e2735710a0c9dd88d06018cee599ee32d1381476fd718833fa40ac2"
+    },
+    {
+      "fecha": "2024-10-15",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242890000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242890000_01D_02H_GIM.INX.gz",
+      "sha256": "42a875dc410ca89ad0c395cf4ff16faba88139e331251e670a510e24b6003d64"
+    },
+    {
+      "fecha": "2024-10-16",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242900000_01D_02H_GIM.INX.gz",
+      "archivo": "JPL0OPSFIN_20242900000_01D_02H_GIM.INX.gz",
+      "sha256": "a37b871c779d627d20e6649435602e4457d6e471484a55f0d0f06cd9c86f7756"
+    }
+  ]
+}

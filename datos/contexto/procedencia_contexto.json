@@ -1,0 +1,675 @@
+{
+  "intervalo_utc": "[2024-09-01, 2024-11-01)",
+  "nota": "Productos historicos; no se garantiza que su version final estuviera disponible en tiempo real.",
+  "magnetometros_septiembre": {
+    "her": {
+      "producto": "her/quasi-def/PT1M/native",
+      "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=her%2Fquasi-def%2FPT1M%2Fnative&time.min=2024-09-01T00%3A00%3A00Z&time.max=2024-10-01T00%3A00%3A00Z&format=csv",
+      "sha256_entrada": "03219748923f5aea3450555bc8488ee033c0230f1c35397bf979497fa3a90cf2",
+      "registros": 43200
+    },
+    "hon": {
+      "producto": "hon/quasi-def/PT1M/native",
+      "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=hon%2Fquasi-def%2FPT1M%2Fnative&time.min=2024-09-01T00%3A00%3A00Z&time.max=2024-10-01T00%3A00%3A00Z&format=csv",
+      "sha256_entrada": "22cb939ff19c4a31bcfb50de62cce2f392bd5db79ff0bb6378fa520a7b14806c",
+      "registros": 43200
+    },
+    "kak": {
+      "producto": "kak/quasi-def/PT1M/native",
+      "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=kak%2Fquasi-def%2FPT1M%2Fnative&time.min=2024-09-01T00%3A00%3A00Z&time.max=2024-10-01T00%3A00%3A00Z&format=csv",
+      "sha256_entrada": "36cb1740ad762b7cff53c5553a06ecb437404b45456dbd046cb9a6804c79868c",
+      "registros": 43200
+    },
+    "sjg": {
+      "producto": "sjg/quasi-def/PT1M/native",
+      "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=sjg%2Fquasi-def%2FPT1M%2Fnative&time.min=2024-09-01T00%3A00%3A00Z&time.max=2024-10-01T00%3A00%3A00Z&format=csv",
+      "sha256_entrada": "2262df2f70effaa1946c32df1e5d0a8c39c48adc2c4ca3dbd75a58ca26404316",
+      "registros": 43200
+    }
+  },
+  "gfz": {
+    "nowcast": {
+      "url": "https://datapub.gfz.de/download/10.5880.Kp.0001/Kp_nowcast/Kp_now2024.wdc",
+      "sha256_entrada": "1430ddc747c365602cc847c378f90e82453baea68163c55af3f4748ecc6bf9a6"
+    },
+    "definitivo": {
+      "url": "https://datapub.gfz.de/download/10.5880.Kp.0001/Kp_definitive/Kp_def2024.wdc",
+      "sha256_entrada": "c775a357ed8c61b6bda674f33dc280728aad7f3db530edd852fe1ac55175e375"
+    },
+    "criterio": "media de los ocho valores ap; no reproduce el ranking oficial GFZ"
+  },
+  "dst": [
+    {
+      "url": "https://wdc.kugi.kyoto-u.ac.jp/dst_provisional/202409/dst2409.for.request",
+      "sha256_entrada": "78cc890fc7c6dcaa201361ee9e44035e6968596506c9403ca12d7321fd393962"
+    },
+    {
+      "url": "https://wdc.kugi.kyoto-u.ac.jp/dst_provisional/202410/dst2410.for.request",
+      "sha256_entrada": "7b524ff4b5938c1a1e407f780d46d264551a8a98022fe4ae0575ff5c3b3960a5"
+    }
+  ],
+  "ebro": {
+    "url": "https://giro.uml.edu/didbase/scaled.php",
+    "registros": 20937,
+    "seleccion": "EB040, foF2; tiempos UTC; respuesta sin cabeceras ni direccion IP"
+  },
+  "kokubunji": {
+    "url": "https://wdc.nict.go.jp/Ionosphere/en/archive/observation-history/factor-manual-TO536-2024H.sjis.txt",
+    "sha256_entrada": "19644bc0a2700bb401fb9f0987aec8fa6d3cbe436b635f5c2e075e17e49ca360",
+    "registros": 1464
+  },
+  "jpl": [
+    {
+      "fecha": "2024-09-01",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242450000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "9f63c469ae26aee67daf4396f854c2be5699d7ddadc1990b89e0eae8c4fa6a43"
+    },
+    {
+      "fecha": "2024-09-02",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242460000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "48117c23ca8c13c8ea1493f803248a78df11668c669740b38620cff6f09f774b"
+    },
+    {
+      "fecha": "2024-09-03",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242470000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "e869b3fca6f01b9cb76ab31dd284705ce0508e34a72d28224354573ff479e723"
+    },
+    {
+      "fecha": "2024-09-04",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242480000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "d226ea8984f4427fc5763012dbbaf3c078c180876357e0a6ba8a81fb59bc02f4"
+    },
+    {
+      "fecha": "2024-09-05",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242490000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "abea01f5b33bca50208e4986179c99003c506faf67f3eb0782d4b83b2c35594b"
+    },
+    {
+      "fecha": "2024-09-06",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242500000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "89ea1d57c1e05f91572e1bb79aeb3096fb5eb47b0a87089f93050d227cd22874"
+    },
+    {
+      "fecha": "2024-09-07",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242510000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "6cb1b6e33f9758a5c5554750ded7c341e379c8f0267c3bd4e4cb44a3e6d4f646"
+    },
+    {
+      "fecha": "2024-09-08",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242520000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "88935e4013eab6b7ec78abb233099bbceeb93b5101a6eeb7be82ba0f42fa3ef8"
+    },
+    {
+      "fecha": "2024-09-09",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242530000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "e7b4b131098d60465c2f95d8826530b34419642df75af926282a49659bc886c2"
+    },
+    {
+      "fecha": "2024-09-10",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242540000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "a7cdd328d1da9f10438f5457974132b73e22420f1629bd9ebff1412199d8585a"
+    },
+    {
+      "fecha": "2024-09-11",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242550000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "0351a6ed652b97ef53bead4a23b5b29a013be4b5c0183279cfefbd2387fe0cec"
+    },
+    {
+      "fecha": "2024-09-12",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242560000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "787cf9837563f20db54c29877718044c51ca2fd13a9ed6f6ed7552ab1d690f5d"
+    },
+    {
+      "fecha": "2024-09-13",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242570000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "63294e893dfe6f83d49041fd037e11bf6fae8b15dfc41796d062190b46d24a09"
+    },
+    {
+      "fecha": "2024-09-14",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242580000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "0104b6f561f45bbac64fbba0c86c74c89a44cb32e8cd616bb944dad85a18baef"
+    },
+    {
+      "fecha": "2024-09-15",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242590000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "d0105b18fa3e47e27853106ca63e6d344b863395fff36a77c7b1ed517962c0cf"
+    },
+    {
+      "fecha": "2024-09-16",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242600000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "7f1de9ed786280083aae62bdb0a2cf962dcca98d3430d20057d851f8ab41de38"
+    },
+    {
+      "fecha": "2024-09-17",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242610000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "6425d825b8c32c084c3eb128860d2dd65e087b21662a59d2945559601490bec5"
+    },
+    {
+      "fecha": "2024-09-18",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242620000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "466ce0ca11b3d86ab8561229290cfbac48e3515eed577b419d5f34c55199b320"
+    },
+    {
+      "fecha": "2024-09-19",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242630000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "7649cfd253bfe4eac645ee23e9fc426c9049395140d630339be9a248fb61f65f"
+    },
+    {
+      "fecha": "2024-09-20",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242640000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "1c6f09ab9b51cbc1ed8b8fabb735ba8891165f88be3d488673629c3f9b9fe372"
+    },
+    {
+      "fecha": "2024-09-21",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242650000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "bd21cc14c3c50e6a8888c2df03639e0e75db58f90ae481e4df81f529d5c60ba9"
+    },
+    {
+      "fecha": "2024-09-22",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242660000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "93d3d9b776e8c63db1fec1807e20a546642c1d240314b2ccb57bf8929f69f191"
+    },
+    {
+      "fecha": "2024-09-23",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242670000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "52aaa84c98576efc7552d4d2c0d136ae236c99a30a846e8ef70a7529a77bc1ea"
+    },
+    {
+      "fecha": "2024-09-24",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242680000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "ffd723813f736f2007e45c5727eea1e1c29b5fd42ec573fba0aebffd2032cc44"
+    },
+    {
+      "fecha": "2024-09-25",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242690000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "a8a32653e60fde15cd583f21a3a5af6d424bce4a7bbf5d14a1a4c95115a7d078"
+    },
+    {
+      "fecha": "2024-09-26",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242700000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "ed910a50472b6a1005c86a1cdb65c4112452d9422848ad521947d5f255a3498f"
+    },
+    {
+      "fecha": "2024-09-27",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242710000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "be3d569cefd42b97aca2b16db23c839d3fc0d6463bccab3b5d7ab9941a3f22cd"
+    },
+    {
+      "fecha": "2024-09-28",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242720000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "427ed937a14a192af76a821fddac0073aa8cb2877465e6a9ec7a3763373ff6eb"
+    },
+    {
+      "fecha": "2024-09-29",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242730000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "38487669353cd296962fce56bdae41c13d28bcbec7dfa342f3d15e882f568e5e"
+    },
+    {
+      "fecha": "2024-09-30",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242740000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "ecf959f84a57d06498969cfb98a096498a1a87319eb07c537300ce3d08fe2309"
+    },
+    {
+      "fecha": "2024-10-01",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242750000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "268d39102460cace3f672813346058d16f9af463c074f6d5d7924db61987fad8"
+    },
+    {
+      "fecha": "2024-10-02",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242760000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "8dcf76e74dc9e1059c09acd7ea43c19788d92d6b202406320a7065781d5da831"
+    },
+    {
+      "fecha": "2024-10-03",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242770000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "104b386d788d6c52e6f680dbe5979b68b909adf6ed7cfaa9222f854972192f74"
+    },
+    {
+      "fecha": "2024-10-04",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242780000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "c463755286d22ad333085d0aa9f68a992fb9306077c53a50c26ae12e6afb27ce"
+    },
+    {
+      "fecha": "2024-10-05",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242790000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "99e247d40b0b0d155b309553af228c141a304ca4c5d087857751f95d39891722"
+    },
+    {
+      "fecha": "2024-10-06",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242800000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "3c9b57c3b3f9d4cc5a69133e60df1bcc2106720fbd11224aaa42a84d2864dad5"
+    },
+    {
+      "fecha": "2024-10-07",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242810000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "4cb97a3f65b2ec068076ed56982b0e9d7cab9bd655c554fa18cb42effca0f3ad"
+    },
+    {
+      "fecha": "2024-10-08",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242820000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "adf42422a8afcec2e450ae53df8f87f628604d434c85b117ad67c8badb684e3c"
+    },
+    {
+      "fecha": "2024-10-09",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242830000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "1b592a1ddf908433030f9d4f878c0aca350ebbf75f863d0cc754fcd1f927dc27"
+    },
+    {
+      "fecha": "2024-10-10",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242840000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "23e5209b29d25f723b51edecee1e7785c99068def731d4c9750973df24234185"
+    },
+    {
+      "fecha": "2024-10-11",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242850000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "dc77eb3407749a83af5bb1e98dc3fd88eeb2072ab1ac8327171122244ad68277"
+    },
+    {
+      "fecha": "2024-10-12",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242860000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "160a1e32956b350a49591db1c30c6b121949293b51fec45911d4c7a8c4253b1b"
+    },
+    {
+      "fecha": "2024-10-13",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242870000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "4858e462ac3556e1a06933ad62cb28dae910e1bca476779275042930fba7813e"
+    },
+    {
+      "fecha": "2024-10-14",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242880000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "ba1090b24e2735710a0c9dd88d06018cee599ee32d1381476fd718833fa40ac2"
+    },
+    {
+      "fecha": "2024-10-15",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242890000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "42a875dc410ca89ad0c395cf4ff16faba88139e331251e670a510e24b6003d64"
+    },
+    {
+      "fecha": "2024-10-16",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242900000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "a37b871c779d627d20e6649435602e4457d6e471484a55f0d0f06cd9c86f7756"
+    },
+    {
+      "fecha": "2024-10-17",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242910000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "aa9925fcf09c9caf07d44ff910e7bed6e1f8fe2b3d18ba19714c4fab6a45b230"
+    },
+    {
+      "fecha": "2024-10-18",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242920000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "fe9ea19a14e74365fc17a7f53c8087cbe7d5461b7c7ae4a1361f2e513bf41e86"
+    },
+    {
+      "fecha": "2024-10-19",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242930000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "6e34146a8d3ec32df4180b3a45220c9df792cc1cbf1e37001a63de8843bbbb66"
+    },
+    {
+      "fecha": "2024-10-20",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242940000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "0c9dc6447560b77d55b0c38884e0cb474bed7584661b7e58dbea9b4f9be2ce68"
+    },
+    {
+      "fecha": "2024-10-21",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242950000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "049c570acf6e2aee66e9a35f489014710f92db89547ed06b41e43a2e4851c2a5"
+    },
+    {
+      "fecha": "2024-10-22",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242960000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "39d47ef4c7d18c99b86369cda9ec882887b5866b4eab23ab11b722575c84d219"
+    },
+    {
+      "fecha": "2024-10-23",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242970000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "171a5e9c9f5ee21658f097186c0a5eff8cff4452334e9d2eac8c494e965e6c8a"
+    },
+    {
+      "fecha": "2024-10-24",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242980000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "ecc74e0afaedda7328c29db9824925cc0382a143832484c8b3b58737ae1e7d50"
+    },
+    {
+      "fecha": "2024-10-25",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20242990000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "844add52a5f1f2f431c76690e7e5916cf7356be192ed5e2c3253f34969365d1b"
+    },
+    {
+      "fecha": "2024-10-26",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243000000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "3ddd74da5d550f14a4d85d61bf005c37810fb4d0f4bf363f566c329e44ac0635"
+    },
+    {
+      "fecha": "2024-10-27",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243010000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "87610238db76aa9435e2f9a60b0e6ec9469f3f3aa0f21cd538c5262ef55a1c41"
+    },
+    {
+      "fecha": "2024-10-28",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243020000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "0997c077c1413ec4ee34479e5fd89c8f622d7f5fe0edc383b082fe5116176180"
+    },
+    {
+      "fecha": "2024-10-29",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243030000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "047e45fd6976044e954b98298a65501cf0421fb1db32dc9373b1d13a850ea6ff"
+    },
+    {
+      "fecha": "2024-10-30",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243040000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "af25ae5c6256b4e586a4531c1c9455852594f9c113c0d4f3b614fad1e1cf474f"
+    },
+    {
+      "fecha": "2024-10-31",
+      "url": "https://sideshow.jpl.nasa.gov/pub/iono_daily/IONEX_final/y2024/JPL0OPSFIN_20243050000_01D_02H_GIM.INX.gz",
+      "sha256_entrada": "106c005fe0b5c3a9d9fa6589f31f695320dad69cd1d6eb5b804123f016b68418"
+    }
+  ],
+  "goes": [
+    {
+      "fecha": "2024-09-01",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240901_v2-0-3.nc",
+      "sha256_entrada": "db30ab3a1e705c56c5c647ab20638cdc4a5a245aa80ed153e7b1258dd478d3e5"
+    },
+    {
+      "fecha": "2024-09-02",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240902_v2-0-3.nc",
+      "sha256_entrada": "100ef7e71a822c40ee96ece9e5f94845a5b9abf6e138c3b3fa640b7a7431a2a6"
+    },
+    {
+      "fecha": "2024-09-03",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240903_v2-0-3.nc",
+      "sha256_entrada": "accacafed42f900ff6663e54cd42eb2a0240a03476000cced6511ce9bce3b84a"
+    },
+    {
+      "fecha": "2024-09-04",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240904_v2-0-3.nc",
+      "sha256_entrada": "c90120535d46b96e6c76811d010f3700d3bcf5188c62319453cd87f4a2a2840a"
+    },
+    {
+      "fecha": "2024-09-05",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240905_v2-0-3.nc",
+      "sha256_entrada": "6ac505ebf5fe9d2259efbe0726576ec058333be9fff630954104d62f4e2d48e1"
+    },
+    {
+      "fecha": "2024-09-06",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240906_v2-0-3.nc",
+      "sha256_entrada": "147a9917fc356ae9f7c54d7fcdae392ae1d89312e5ee9274e612e43a4c24da56"
+    },
+    {
+      "fecha": "2024-09-07",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240907_v2-0-3.nc",
+      "sha256_entrada": "83ae754af1e83c8ed298fcb9c1c4125da3b2f8344417fab25eb6e37a094f9f32"
+    },
+    {
+      "fecha": "2024-09-08",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240908_v2-0-3.nc",
+      "sha256_entrada": "7f4462300b43247019a55b80de0e5b4dcd0d097ba44e5af83bb42f6cc69b4df3"
+    },
+    {
+      "fecha": "2024-09-09",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240909_v2-0-3.nc",
+      "sha256_entrada": "1d528f8c977bd8c0c028d4a88829432a9c971278d5be01f230b3238db83aec44"
+    },
+    {
+      "fecha": "2024-09-10",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240910_v2-0-3.nc",
+      "sha256_entrada": "ee85a784dba600f10a81d7c4638610d8085bea58d2dfb9bc92de3164037fd132"
+    },
+    {
+      "fecha": "2024-09-11",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240911_v2-0-3.nc",
+      "sha256_entrada": "4262e87af83b36951689cbfb66dd08b9bf4432ae528ec073fc84dd8aafde2915"
+    },
+    {
+      "fecha": "2024-09-12",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240912_v2-0-3.nc",
+      "sha256_entrada": "6e1aa00d800323d5b07bf8c1fdfeac0be9944704575f0b8c98c766052983cbf8"
+    },
+    {
+      "fecha": "2024-09-13",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240913_v2-0-3.nc",
+      "sha256_entrada": "b8664cbc8102103e69bd14f0d570675be320608293a5dfe70e61210e7fae773c"
+    },
+    {
+      "fecha": "2024-09-14",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240914_v2-0-3.nc",
+      "sha256_entrada": "437059d31ccbbe16927323a2d9fb34aca0564d0927eb6bc67a6c0e32461fecb6"
+    },
+    {
+      "fecha": "2024-09-15",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240915_v2-0-3.nc",
+      "sha256_entrada": "3fa2976a296a651746a8d41ba1525b7992f583990d464541444a425da17f9907"
+    },
+    {
+      "fecha": "2024-09-16",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240916_v2-0-3.nc",
+      "sha256_entrada": "567a2ba1aa9f2f7fd3ce832d75a98b9d69e6e93977557c611232959d84db04f7"
+    },
+    {
+      "fecha": "2024-09-17",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240917_v2-0-3.nc",
+      "sha256_entrada": "dc6d5a24e108d31b5792da26662ad4a032286d3a9ffa667d7b4136e9175b3242"
+    },
+    {
+      "fecha": "2024-09-18",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240918_v2-0-3.nc",
+      "sha256_entrada": "dfd2a0fb929da48159436c625034202a02f120372fec5829df4a9848bb596f95"
+    },
+    {
+      "fecha": "2024-09-19",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240919_v2-0-3.nc",
+      "sha256_entrada": "57ca12ae660babd87d9748c6cef7c641dba5c49585c0bf741034ac684d2b2d88"
+    },
+    {
+      "fecha": "2024-09-20",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240920_v2-0-3.nc",
+      "sha256_entrada": "9e6d7f75170e9a3f81fef35724adf5122b77d1fe8671526474568c156e9851c6"
+    },
+    {
+      "fecha": "2024-09-21",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240921_v2-0-3.nc",
+      "sha256_entrada": "d46268b2a4101d2589dbd6e3276300c4423a13d10be55ca1a2fb80afdfcbaca0"
+    },
+    {
+      "fecha": "2024-09-22",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240922_v2-0-3.nc",
+      "sha256_entrada": "abcb32eab8a679041a3fcc733560be61501f5719a3e24c79fc9d125312a4b74e"
+    },
+    {
+      "fecha": "2024-09-23",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240923_v2-0-3.nc",
+      "sha256_entrada": "fee3bbf9ff822bbd565a36ac6b9e864a7fc1e6925a72cc241e66efd23640e318"
+    },
+    {
+      "fecha": "2024-09-24",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240924_v2-0-3.nc",
+      "sha256_entrada": "b79f1b9973a32bab89288950d77930ce08de42cb2327d8a80c18380fce9894cd"
+    },
+    {
+      "fecha": "2024-09-25",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240925_v2-0-3.nc",
+      "sha256_entrada": "b10be1fdebcb3f93e29c3a0bb18fdc676e82b2c5d3d8ef77c52108359f92640f"
+    },
+    {
+      "fecha": "2024-09-26",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240926_v2-0-3.nc",
+      "sha256_entrada": "52e3665a4142f95b1e921f48ee6412df1905277b0f02d953e477f182f7d13579"
+    },
+    {
+      "fecha": "2024-09-27",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240927_v2-0-3.nc",
+      "sha256_entrada": "27378eb195d388dc4206495bbdbee181037ba2f76a9630c614b4cc64e125450d"
+    },
+    {
+      "fecha": "2024-09-28",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240928_v2-0-3.nc",
+      "sha256_entrada": "4a59bdf395f4005aa124f3394cc7d318753c1bed6dd96b6d181a0ae00cb6a8af"
+    },
+    {
+      "fecha": "2024-09-29",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240929_v2-0-3.nc",
+      "sha256_entrada": "2a389d5ca059a17822cc5f31bbb7c676e3f3802b9880851b741b6b33ec810fad"
+    },
+    {
+      "fecha": "2024-09-30",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/09/sci_mpsh-l2-avg5m_g16_d20240930_v2-0-3.nc",
+      "sha256_entrada": "1e7fe73fd2251c2d4b8d471170c2949e73248ff597443e958797bb942ea6e0c1"
+    },
+    {
+      "fecha": "2024-10-01",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241001_v2-0-3.nc",
+      "sha256_entrada": "51de3788a1043240af9b153d1903974c9e91a402bc32635747764ce75fd9ea86"
+    },
+    {
+      "fecha": "2024-10-02",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241002_v2-0-3.nc",
+      "sha256_entrada": "f1a6d326bc70f8a3666621915fb8b6636f72dfdbcf32ee95958d31a12da94c9e"
+    },
+    {
+      "fecha": "2024-10-03",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241003_v2-0-3.nc",
+      "sha256_entrada": "f61e0f49bd956b5505f7ef48b72ca69e3fa632f211de8a67976add022066eadb"
+    },
+    {
+      "fecha": "2024-10-04",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241004_v2-0-3.nc",
+      "sha256_entrada": "a1dd19a2dfa21c38823fca65fb99bd3baff2eeb696e06d690d0f0cac5c8e9375"
+    },
+    {
+      "fecha": "2024-10-05",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241005_v2-0-3.nc",
+      "sha256_entrada": "e10ef2f0df2eff92362297025c0682d1464c70b2cfc74bb9005f3cc201091e5c"
+    },
+    {
+      "fecha": "2024-10-06",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241006_v2-0-3.nc",
+      "sha256_entrada": "fabca49d607e8daf8a2628453d65a6c32f978932aa6b28bdb025f07c9fdb9bad"
+    },
+    {
+      "fecha": "2024-10-07",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241007_v2-0-3.nc",
+      "sha256_entrada": "9c7fdba957203edbdf43546fa9d74587f3ab57a4246c13d9eaa331a448d5b526"
+    },
+    {
+      "fecha": "2024-10-08",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241008_v2-0-3.nc",
+      "sha256_entrada": "b91361f297ca00cb6a9f6e2cbb681e5bd637c345b39afe2b05fa0c915e7bcb85"
+    },
+    {
+      "fecha": "2024-10-09",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241009_v2-0-3.nc",
+      "sha256_entrada": "7f8c7f1963dcc8d2810fb07d14fd2a6f9f94b8a3abe0fbadd97f3f6386efbc53"
+    },
+    {
+      "fecha": "2024-10-10",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241010_v2-0-3.nc",
+      "sha256_entrada": "0ddc64ac6025c6f14b479daf9592493b067439bdca9ec6b0d2d325259420cfed"
+    },
+    {
+      "fecha": "2024-10-11",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241011_v2-0-3.nc",
+      "sha256_entrada": "436ec6cfaec0644871cd91c799d2fbbe55b81430df778413a6c0d2d097f7b281"
+    },
+    {
+      "fecha": "2024-10-12",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241012_v2-0-3.nc",
+      "sha256_entrada": "7f9bb6bb30cfa7c5d265cc1d8209732312ee4fb087699855d97612ddbec543aa"
+    },
+    {
+      "fecha": "2024-10-13",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241013_v2-0-3.nc",
+      "sha256_entrada": "33df6e281a9996040333667390edaddc518b8a6f028653a3578eb328bd5e8111"
+    },
+    {
+      "fecha": "2024-10-14",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241014_v2-0-3.nc",
+      "sha256_entrada": "4d0bc77ff4b3aca5d90003d1504dc6125f3728a6279e01cae0dcb459001e0fb3"
+    },
+    {
+      "fecha": "2024-10-15",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241015_v2-0-3.nc",
+      "sha256_entrada": "89d7837267d6699be1a68e265e074a35cd81a51f87feecefe0ba6d8d3ac5ee9e"
+    },
+    {
+      "fecha": "2024-10-16",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241016_v2-0-3.nc",
+      "sha256_entrada": "638804bec383f263cb24841d3653c07a248c62daf1b676b083e244630bac3983"
+    },
+    {
+      "fecha": "2024-10-17",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241017_v2-0-3.nc",
+      "sha256_entrada": "502500be8f21ae7a6021428fef978c377bf13ee1af3ebbeaf0deb3a3f751c8d3"
+    },
+    {
+      "fecha": "2024-10-18",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241018_v2-0-3.nc",
+      "sha256_entrada": "fdf47ee46c56518494d387d4998388341c399df6b6fb855507581187e675539c"
+    },
+    {
+      "fecha": "2024-10-19",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241019_v2-0-3.nc",
+      "sha256_entrada": "cdbf0c2a9f08e4aaf21709c0ae63a7f26bf8893ad17cec2f2527297cf244d2c2"
+    },
+    {
+      "fecha": "2024-10-20",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241020_v2-0-3.nc",
+      "sha256_entrada": "13d57a12aa37e4d9719661151989410b913a95d3d0dfc850f0c15f18a25d7e40"
+    },
+    {
+      "fecha": "2024-10-21",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241021_v2-0-3.nc",
+      "sha256_entrada": "47e62c04182f863efc4ad8b5e4111c351b1d6c5dd48da52897ae1a8566f2117f"
+    },
+    {
+      "fecha": "2024-10-22",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241022_v2-0-3.nc",
+      "sha256_entrada": "be569fb79589f16b9a4cbc9c8a86d4e44cfae29e58aa81b41f3e143dd1311314"
+    },
+    {
+      "fecha": "2024-10-23",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241023_v2-0-3.nc",
+      "sha256_entrada": "6c06e2a06b85a6f03e15a9eaaadcffa69e4b982feade5f9509c20093aabc64d2"
+    },
+    {
+      "fecha": "2024-10-24",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241024_v2-0-3.nc",
+      "sha256_entrada": "624432fa78e587f15ee60a2607764bd8d73f1b2a832108a6943fbdc4cfe75419"
+    },
+    {
+      "fecha": "2024-10-25",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241025_v2-0-3.nc",
+      "sha256_entrada": "365dd0fbb9efa194f93df66c98ed5b97ee30b027d4d65512044370cb3dfecd2c"
+    },
+    {
+      "fecha": "2024-10-26",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241026_v2-0-3.nc",
+      "sha256_entrada": "7b26db4be1fb11cb5e5086ba78be7f74c28bf99537779906182d2d115a121df5"
+    },
+    {
+      "fecha": "2024-10-27",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241027_v2-0-3.nc",
+      "sha256_entrada": "0f2eda567194ab94e59007c6824b683c216a636a8bcd3ec0ddd17c2040d4624e"
+    },
+    {
+      "fecha": "2024-10-28",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241028_v2-0-3.nc",
+      "sha256_entrada": "b06e29aa96bc78415cc9d80cb3eb135e0d002af93a049986628a88a6f8659f9b"
+    },
+    {
+      "fecha": "2024-10-29",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241029_v2-0-3.nc",
+      "sha256_entrada": "c9bd4d5180e91f217dcb30013f726b57019dcce32b3cdfe5d0a7c71e62f30952"
+    },
+    {
+      "fecha": "2024-10-30",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241030_v2-0-3.nc",
+      "sha256_entrada": "327c230fe87ed76d44c61e4c00021b430461d051f68a0ed2346e59a11c058332"
+    },
+    {
+      "fecha": "2024-10-31",
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/mpsh-l2-avg5m_science/2024/10/sci_mpsh-l2-avg5m_g16_d20241031_v2-0-3.nc",
+      "sha256_entrada": "d7a106728e8d434988d021271dcfef266391414ab602340f4a19edad45a68ae9"
+    }
+  ]
+}
