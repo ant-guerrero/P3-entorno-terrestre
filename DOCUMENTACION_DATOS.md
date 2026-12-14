@@ -4,7 +4,7 @@ Los notebooks se ejecutan con los archivos locales de `datos/` y con la
 referencia de Kyoto descrita más abajo. Los JSON de procedencia conservan
 las fuentes, versiones y huellas de los productos preparados.
 
-## Notebook 1: magnetómetros y Dst
+## Parte A: magnetómetros y Dst
 
 - `datos/magnetometros/{her,hon,kak,sjg}/`: observaciones de un minuto en
   formato IAGA-2002 de octubre de 2024 para Hermanus, Honolulu, Kakioka y
@@ -19,7 +19,7 @@ material GFZ de preparación. La media de las perturbaciones de las cuatro
 estaciones es una aproximación docente; no reproduce el algoritmo oficial
 ni convierte el resultado en Dst.
 
-## Notebooks 2 y 3: ionosfera y electrones
+## Partes B y C: ionosfera y electrones
 
 - `datos/entorno/`: series TEC, foF2, electrones GOES-16 y productos
   horarios preparados para la comparación y la síntesis.

@@ -17,9 +17,9 @@ o utiliza la ejecución local indicada más abajo.
 ## Realizar la práctica
 
 1. Abre los notebooks en este orden:
-   - [1. Del magnetómetro al Dst-docente](01_del_magnetometro_al_Dst_docente.ipynb).
-   - [2. Ionosfera y electrones](02_ionosfera_y_electrones.ipynb).
-   - [3. Síntesis del entorno terrestre](03_sintesis_entorno_terrestre.ipynb).
+   - [Parte A. Del magnetómetro al Dst-docente](01_del_magnetometro_al_Dst_docente.ipynb).
+   - [Parte B. Ionosfera y electrones](02_ionosfera_y_electrones.ipynb).
+   - [Parte C. Síntesis del entorno terrestre](03_sintesis_entorno_terrestre.ipynb).
 2. Ejecuta las celdas de cada notebook en orden. En JupyterLab puedes usar
    **Run → Run All Cells**.
 3. Contesta en Blackboard las preguntas numeradas de los notebooks,
