@@ -1,76 +1,58 @@
-# P3: análisis de datos del entorno terrestre
+# P3 · Análisis del entorno terrestre
 
-> **Práctica en preparación.** Los resultados y filtros aún requieren
-> revisión científica y los tiempos no se han probado con alumnado. Consulta
-> la procedencia y las condiciones de uso en la documentación de los datos.
+Repositorio local de trabajo para la versión definitiva de la práctica.
+Combina la reconstrucción docente del Dst del notebook 1 de `P3-revisada`
+con los notebooks 2 y 3 de `P3-publicacion`.
 
-Prototipo docente sobre la tormenta geomagnética de octubre de 2024:
+## Secuencia de la práctica
 
-1. `01_del_magnetometro_al_Dst_docente.ipynb`: construcción de una
-   aproximación docente y comparación con el Dst provisional de Kyoto.
-2. `02_ionosfera_y_electrones.ipynb`: comparación de TEC y foF2 en Ebro
-   y Kokubunji, y electrones de GOES-16.
-3. `03_sintesis_entorno_terrestre.ipynb`: síntesis de las observaciones.
+1. `01_del_magnetometro_al_Dst_docente.ipynb`: construir un índice docente
+   a partir de cuatro observatorios y compararlo con el Dst provisional de
+   Kyoto. No reproduce el algoritmo oficial.
+2. `02_ionosfera_y_electrones.ipynb`: explorar TEC, foF2 y flujo electrónico
+   de GOES-16.
+3. `03_sintesis_entorno_terrestre.ipynb`: reunir las observaciones y
+   discutir sus diferencias y limitaciones.
 
-Los notebooks usan datos locales y no necesitan descargarlos durante la
-práctica. Deben abrirse y ejecutarse desde la raíz de esta carpeta.
-El diseño previsto es de 120 minutos, pero no se ha ensayado con alumnado.
-Los resultados y filtros aún requieren revisión científica.
+Los notebooks usan datos locales y no descargan información al ejecutarse.
+Abre esta carpeta como raíz del workspace en VS Code y ejecuta las celdas
+en orden.
 
-## Abrir en Binder
+## Preparación
 
-Elige uno de estos accesos para abrir el repositorio en un entorno Jupyter:
-
-[![Abrir en mybinder.org](https://img.shields.io/badge/Abrir-mybinder.org-orange)](https://mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
-[![Abrir en 2i2c](https://img.shields.io/badge/Abrir-2i2c-blue)](https://2i2c.mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
-[![Abrir en GESIS](https://img.shields.io/badge/Abrir-GESIS-green)](https://gesis.mybinder.org/v2/gh/ant-guerrero/P3-entorno-terrestre/main)
-
-mybinder.org distribuye las sesiones entre miembros de una federación;
-los otros dos enlaces intentan acceder directamente a los servicios de
-2i2c y GESIS. Comparten parte de la infraestructura y no se garantiza que
-funcionen de forma independiente.
-
-1. Pulsa un botón y espera a que se construya y abra el entorno. La primera
-   vez puede tardar varios minutos.
-2. Abre los notebooks en el orden indicado arriba y ejecuta sus celdas en
-   orden, por ejemplo con **Run → Run All Cells** en JupyterLab.
-3. La sesión es temporal: descarga tus archivos modificados antes de
-   cerrarla. No introduzcas datos privados en estos servicios públicos.
-
-Si un acceso falla, prueba otro o utiliza la ejecución local descrita
-abajo. El 13 de diciembre de 2026 la página de 2i2c respondió desde
-nuestra conexión, mientras que mybinder.org devolvió un error 403 y GESIS
-no respondió. **No se ha comprobado el arranque de esta práctica en
-ninguno de los tres servicios.**
-
-## Ejecución local
-
-En un entorno Python con Jupyter o VS Code, instalar las dependencias de
-`requirements.txt`, seleccionar el kernel del entorno y ejecutar los
-notebooks en orden. La versión utilizada para la comprobación local es
-Python 3.12.10. Las dependencias no están fijadas a versiones concretas.
-
-Con el entorno activado, puede repetirse la comprobación de los tres
-cuadernos ejecutando:
+Se requiere Python 3.10 o posterior. En PowerShell:
 
 ```powershell
-python preparacion\scripts\ejecutar-notebooks.py
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-Este comando actualiza las salidas de los notebooks de esta copia.
-La comprobación bloquea las descargas mediante `urllib.request.urlopen`;
-no es una prueba de aislamiento completo de la red.
+En VS Code, selecciona el intérprete de `.venv` como kernel de los notebooks.
 
-## Datos y publicación
+## Preguntas para Blackboard Ultra
 
-[DOCUMENTACION_DATOS.md](DOCUMENTACION_DATOS.md) conserva la procedencia,
-limitaciones y condiciones conocidas del prototipo. Se han incluido
-únicamente los archivos necesarios para los notebooks y algunas
-referencias de procedencia: los materiales de preparación y auditoría
-completos permanecen en la copia de trabajo original, por lo que algunas
-rutas y comandos de ese documento no están incluidos aquí.
+Las preguntas de los tres notebooks están numeradas del 01 al 24. El archivo
+`P3_preguntas_abiertas_QTI21.zip` contiene una copia como preguntas de
+desarrollo para corrección manual. En Blackboard: **Gestionar bancos → + →
+Importar desde paquete QTI 2.1**; después se pueden reutilizar en una prueba.
+Las preguntas remiten a las gráficas de los notebooks, que no se incluyen en
+el paquete. Comprueba los enunciados y la importación antes de usarlo con
+alumnado.
 
-Esta práctica está en un repositorio distinto del repositorio original.
-La ficha de NICT solicita contactar antes de enviar artículos o hacer
-presentaciones científicas que utilicen sus datos; no especifica las
-condiciones de redistribución para materiales docentes.
+Si se modifican los enunciados, ejecuta `python generar_banco_qti.py` para
+regenerar el ZIP. El script comprueba que las 24 preguntas estén en orden.
+
+## Contenido
+
+- `datos/`: observaciones y series preparadas que usan los tres notebooks.
+- `preparacion/comprobacion-octubre/`: referencia del Dst provisional de
+  Kyoto utilizada en la comparación del notebook 1.
+- `p3_magnetismo.py`, `p3_entorno.py` y `p3_contexto.py`: lectores y
+  funciones auxiliares estrictamente necesarias para ejecutar los notebooks;
+  no se incluyen los scripts de preparación ni las pruebas del repositorio
+  de publicación.
+- `DOCUMENTACION_DATOS.md`: procedencia, transformaciones y limitaciones.
+
+Los resultados y filtros de ionosfera y electrones son exploratorios.
+Consulta la documentación de datos antes de interpretar o redistribuirlos.
