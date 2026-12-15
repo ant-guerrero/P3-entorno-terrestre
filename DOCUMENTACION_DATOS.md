@@ -14,8 +14,16 @@ las fuentes, versiones y huellas de los productos preparados.
   Dst provisional de Kyoto, utilizado solo al final para comparar con el
   índice docente reconstruido en el notebook.
 
-El notebook usa los cinco días tranquilos de octubre identificados en el
-material GFZ de preparación. La media de las perturbaciones de las cuatro
+El notebook usa los cinco días más tranquilos de octubre de la
+[lista oficial de GFZ para 2024](https://datapub.gfz-potsdam.de/download/10.5880.Kp.0001/Quiet_Disturbed_Days/QD_days2024.txt).
+La referencia se promedia con los cinco días y sus huecos interiores se
+interpolan linealmente, sin extrapolar en los extremos.
+La selección es relativa a cada mes. Según los
+[criterios de GFZ](https://www.gfz.de/en/section/geomagnetism/data-products-services/kp-index/q/d-days-1),
+una A señala un día con $A_p > 6$; una K señala un día con $A_p \leq 6$,
+pero al menos un valor de $K_p > 3$ o al menos dos de $K_p > 2+$.
+Ambas letras advierten de que el día no fue realmente tranquilo.
+La media de las perturbaciones de las cuatro
 estaciones es una aproximación docente; no reproduce el algoritmo oficial
 ni convierte el resultado en Dst.
 
@@ -23,8 +31,8 @@ ni convierte el resultado en Dst.
 
 - `datos/entorno/`: series TEC, foF2, electrones GOES-16 y productos
   horarios preparados para la comparación y la síntesis.
-- `datos/contexto/`: datos de septiembre y octubre de 2024 usados en la
-  simulación de decisión temporal, los perfiles y los mapas TEC JPL.
+- `datos/contexto/`: datos de septiembre y octubre de 2024 usados en las
+  comparaciones retrospectivas, los perfiles y los mapas TEC JPL.
 - `datos/entorno/procedencia.json`,
   `datos/entorno/procedencia_tec_jpl.json` y
   `datos/contexto/procedencia_contexto.json`: identificadores y procedencia
@@ -37,9 +45,9 @@ procedencia documentan las versiones y transformaciones concretas.
 
 ## Alcance y limitaciones
 
-Los datos históricos se prepararon después de los episodios. La simulación
-de un corte temporal no demuestra que esas mismas versiones estuvieran
-disponibles en tiempo real. Los filtros de TEC, foF2 y electrones son
-exploratorios; sus huecos no equivalen a ausencia física de la señal.
+Los datos históricos se prepararon después de los episodios. Los perfiles
+de referencia son exploratorios y no establecen por sí solos anomalías
+validadas. Los filtros de foF2 y electrones son exploratorios; sus huecos no
+equivalen a ausencia física de la señal.
 Consulta las condiciones de uso de cada fuente antes de redistribuir los
 datos o sus resultados.

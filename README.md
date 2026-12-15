@@ -25,6 +25,9 @@ o utiliza la ejecución local indicada más abajo.
 3. Contesta en Blackboard las preguntas numeradas de los notebooks,
    apoyándote en las gráficas y observaciones de la práctica.
 
+En B.1.1, ejecuta la celda de los mapas para activar los deslizadores;
+necesitan que el kernel siga en funcionamiento.
+
 Los datos están incluidos en el repositorio y no se descargan durante la
 ejecución. Se utilizan exclusivamente con fines docentes.
 
